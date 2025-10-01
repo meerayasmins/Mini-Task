@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Payment Form</title>
+</head>
+<body>
+    <h2>Credit Card Payment</h2>
+
+    <form>
+        <fieldset>
+            <legend>Enter your card details</legend>
+
+            <!-- Card Type -->
+            <div>
+                <label for="card-type">Card Type:</label><br>
+                <select id="card-type" name="card-type" required>
+                    <option value="">-- Select a card type --</option>
+                    <option value="visa">Visa</option>
+                    <option value="mastercard">MasterCard</option>
+                    <option value="amex">American Express</option>
+                </select>
+            </div><br>
+
+            <!-- Card Number -->
+            <div>
+                <label for="card-number">Card Number:</label><br>
+                <input type="text" id="card-number" name="card-number" maxlength="16" placeholder="xxxx xxxx xxxx xxxx" required>
+            </div><br>
+
+            <!-- Expiration Date -->
+            <div>
+                <label for="expiry">Expiration Date:</label><br>
+                <input type="month" id="expiry" name="expiry" required>
+            </div><br>
+
+            <!-- CVV -->
+            <div>
+                <label for="cvv">CVV:</label><br>
+                <input type="password" id="cvv" name="cvv" maxlength="3" placeholder="123" required>
+            </div><br>
+
+            <!-- Submit Button -->
+            <div>
+                <button type="submit">Submit Payment</button>
+            </div>
+        </fieldset>
+    </form>
+</body>
+</html>

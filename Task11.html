@@ -1,0 +1,92 @@
+
+</html><!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>All HTML Input Types</title>
+</head>
+<body>
+    <h1>HTML Input Types Example</h1>
+
+    <form>
+        <!-- Text -->
+        <label for="text">Text:</label>
+        <input type="text" id="text" name="text" value="Sample Text"><br><br>
+
+        <!-- Password -->
+        <label for="password">Password:</label>
+        <input type="password" id="password" name="password" value="12345"><br><br>
+
+        <!-- Email -->
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" value="example@example.com"><br><br>
+
+        <!-- Number -->
+        <label for="number">Number:</label>
+        <input type="number" id="number" name="number" value="10" min="0" max="100"><br><br>
+
+        <!-- Radio -->
+        Gender:<br>
+        <input type="radio" id="male" name="gender" value="male" checked>
+        <label for="male">Male</label>
+        <input type="radio" id="female" name="gender" value="female">
+        <label for="female">Female</label><br><br>
+
+        <!-- Checkbox -->
+        <input type="checkbox" id="subscribe" name="subscribe" checked>
+        <label for="subscribe">Subscribe to newsletter</label><br><br>
+
+        <!-- Textarea -->
+        <label for="message">Message:</label><br>
+        <textarea id="message" name="message" rows="4" cols="50">Hello! This is a default message.</textarea><br><br>
+
+        <!-- Select / Dropdown -->
+        <label for="country">Country:</label>
+        <select id="country" name="country">
+            <option value="usa" selected>USA</option>
+            <option value="canada">Canada</option>
+            <option value="uk">UK</option>
+        </select><br><br>
+
+        <!-- Date -->
+        <label for="dob">Date of Birth:</label>
+        <input type="date" id="dob" name="dob" value="2000-01-01"><br><br>
+
+        <!-- Time -->
+        <label for="appt">Appointment Time:</label>
+        <input type="time" id="appt" name="appt" value="10:00"><br><br>
+
+        <!-- Color -->
+        <label for="favcolor">Favorite Color:</label>
+        <input type="color" id="favcolor" name="favcolor" value="#ff0000"><br><br>
+
+        <!-- Range -->
+        <label for="volume">Volume:</label>
+        <input type="range" id="volume" name="volume" min="0" max="100" value="50"><br><br>
+
+        <!-- URL -->
+        <label for="website">Website:</label>
+        <input type="url" id="website" name="website" value="https://example.com"><br><br>
+
+        <!-- Tel -->
+        <label for="phone">Phone:</label>
+        <input type="tel" id="phone" name="phone" value="+1234567890"><br><br>
+
+        <!-- Search -->
+        <label for="search">Search:</label>
+        <input type="search" id="search" name="search" value="Search here"><br><br>
+
+        <!-- File -->
+        <label for="file">Upload File:</label>
+        <input type="file" id="file" name="file"><br><br>
+
+        <!-- Hidden -->
+        <input type="hidden" name="hiddenField" value="secret">
+
+        <!-- Submit and Reset Buttons -->
+        <input type="submit" value="Submit">
+        <input type="reset" value="Reset">
+    </form>
+</body>
+</html>
